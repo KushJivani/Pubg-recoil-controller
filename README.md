@@ -1,60 +1,114 @@
-# KJ: PUBG Recoil Controller
+# KJmouse: PUBG Recoil Controller
 
-**KJ Recoil and Overlay.** Recoil control, a top overlay and map tools for PUBG: BATTLEGROUNDS, in one small
-Windows app. App made by KJ.
+**KJ Recoil and Overlay.** Recoil control, an on-screen overlay, map tools and an audio visualizer for
+PUBG: BATTLEGROUNDS, in one small Windows app. App made by KJ.
 
 <p align="center">
-  <img src="docs/media/tour.gif" width="900" alt="A tour of KJ: Home, Guns, Loadouts, Keys, Map and Distance, Top overlay, About">
+  <img src="docs/media/tour.gif" width="900" alt="A tour of KJmouse: Home, Guns, Loadouts, Keys, Map and Distance, Top overlay, About">
 </p>
 
 <p align="center">
   <b>Get a key:</b> message <b>kj4402</b> on Discord &nbsp;·&nbsp;
-  <b><a href="https://github.com/KushJivani/Pubg-recoil-controller/releases/latest">Download the latest version</a></b> &nbsp;·&nbsp;
+  <b><a href="https://github.com/KushJivani/Pubg-recoil-controller/releases/latest">Download KJmouse.exe</a></b> &nbsp;·&nbsp;
   <b><a href="docs/media/kj-tour.mp4">Watch the video</a></b>
 </p>
 
-Windows 10 or 11, nothing to install: one `.exe`. A key works on one PC.
+Windows 10 or 11. Nothing to install: one `KJmouse.exe`. A key works on one PC.
 
-## Recoil control
+## Getting started
 
-- Pulls the mouse down while you fire, along a curve you tune for each gun, sight and stance (standing,
-  crouching, prone): first-shot pull, start and full pull, time to full pull, sideways pull and up to 8 points.
-- Reads your own PUBG settings on first start (sensitivity, keys, hold or toggle), with a setup screen and Undo.
-- Training Mode calibration: spray at a wall for a few seconds and it measures the pull from the picture.
-- Loadouts of two guns that follow PUBG's 1 and 2 keys, each with its fire mode. The fire mode can also be read
-  from PUBG's own icon on screen.
+1. Download `KJmouse.exe` from the [latest release](https://github.com/KushJivani/Pubg-recoil-controller/releases/latest) and start it.
+2. Paste your key (`KJ-XXXX-XXXX-XXXX-XXXX`) and press **Activate**. KJmouse checks it once with its licence
+   server and then works offline on that PC. A key works on the first PC that activates it.
+3. A short setup follows: Simple or Advanced, your PUBG sensitivity (read from PUBG's own settings file), fire
+   and aim keys, your first loadout and the overlay.
+
+KJmouse starts from settings that already work, tuned on the author's PC. Each gun profile remembers the
+sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivity and the view moves the same.
+
+## What's in it
+
+<details>
+<summary><b>Recoil control</b></summary>
+
+- Pulls the mouse down while you fire, along a curve for each gun type: AR, SMG, LMG, DMR and Pistol.
+- **Simple mode** shows the pull as sliders with − and + buttons and a short explanation each: overall
+  strength, first-shot pull, starting and full pull, time to full pull, sideways pull. **Advanced mode** shows
+  every value as an exact number, the curve's points and the per-weapon lists. Both change the same settings;
+  switch at the top of the window.
+- Loadouts of two guns that follow PUBG's 1 and 2 keys; weapon detection from the gun shown on PUBG's HUD,
+  with manual choice as a fallback.
+- Training Mode calibration: spray at a wall and it measures the pull, showing before and after.
 - Keeps pulling when you jump, press Tab, M or Esc, or free-look.
+</details>
 
-## Top overlay
+<details>
+<summary><b>Top overlay</b></summary>
 
 <p align="center"><img src="docs/media/overlay-card.gif" width="900" alt="The top overlay card changing with the gun in hand, sight, stance and state"></p>
 
-- A small card at the top of the screen: on or off, your two guns as pictures (the one in your hands lit),
-  sight, stance and fire mode, kept clear of PUBG's own HUD.
-- Colours, border, corners and contents are yours to change, and one key hides every overlay.
+- A small card at the top of the screen: on or off, your two guns as pictures, sight, stance and fire mode.
+- Colours, border, corners, size, position and contents are yours to change; one key hides every overlay.
+</details>
 
-## Map and distance
+<details>
+<summary><b>Map, minimap, distance and mortar</b></summary>
 
 <p align="center"><img src="docs/media/distance.gif" width="720" alt="The distance calculator: point A, a live line to the mouse, point B and the distance"></p>
 
-- **Distance calculator:** on PUBG's large map hold Alt and right-click point A, then right-click point B.
-  A dashed line follows the mouse with the live distance, then the distance shows in large type.
-  You can zoom or move the map between the two points.
-- Markers on the large map and on the minimap: vending machines, secret rooms, boats, gliders and more.
+- Markers on PUBG's large map and minimap: vending machines, secret rooms, boats, gliders and more.
+  They follow the map while you drag or zoom it, and a small dot shows when the minimap has been found.
+- **Distance:** hold Alt on the large map and right-click point A, then point B. A dashed line follows the
+  mouse with the live distance.
+- **Mortar mode:** the card also shows the height difference you type, the straight-line distance and a
+  mortar setting. PUBG's mortar maths isn't confirmed, so the height effect is your own Training Mode
+  measurement; without one the setting is the flat distance.
+</details>
+
+<details>
+<summary><b>Audio visualizer</b></summary>
+
+- Bars, mirror, wave, rings or particles on screen that move with the sound you hear. Off until you switch it on.
+- It mixes all sound into one channel first, so it can never show where a sound comes from. Sound is read
+  only while it is on and shown; nothing is recorded or sent.
+</details>
+
+<details>
+<summary><b>Themes, profiles and sharing</b></summary>
+
+- Colour themes (KJmouse, Neon, Midnight, Crimson, Gold, Forest, Graphite, High contrast) or your own colours.
+- **Share all my settings** makes one code with your guns, loadouts and strengths, and the overlay and map
+  look if you want. Never your keys, sensitivity, licence or machine code. Importing shows what is inside
+  first, then you replace yours or add the guns.
+- Backups of your last saves, restore with one click, import and export as a file.
+</details>
 
 ## Screenshots
 
 | | |
 |---|---|
-| ![Home](docs/screenshots/home.png) | ![Guns](docs/screenshots/guns.png) |
-| ![Map and Distance](docs/screenshots/map.png) | ![Top overlay settings](docs/screenshots/overlay-settings.png) |
+| ![Home](docs/screenshots/home.png) | ![Guns in Simple mode](docs/screenshots/guns.png) |
+| ![Loadouts](docs/screenshots/loadouts.png) | ![Map and Distance](docs/screenshots/map.png) |
+| ![Top overlay settings](docs/screenshots/overlay-settings.png) | ![Audio visualizer](docs/screenshots/visualizer.png) |
 
 ## Safe on your PC
 
-- Works offline: no network at all. Your settings stay in `%LOCALAPPDATA%\MousePull`.
+- **Network:** KJmouse makes no network requests at all, except one when you press Activate with a key.
+  No update checks, no telemetry, nothing in the background.
 - Reads screen pixels only. It never reads or changes the game's memory and never attaches to the game.
 - No random "humanising": the same input always gives the same pull.
-- Updating keeps everything: start the new `.exe` and it takes over from the old one with your settings.
+- Updating keeps everything: start the new `.exe` and it takes over from the old one with your settings
+  (from MousePull and KJ 5.x too).
+
+## Troubleshooting
+
+- **"This key is already used on another PC."** A key works on one PC. Message kj4402 on Discord.
+- **"Couldn't reach KJmouse's licence server."** Check your internet and try again, or message kj4402 on
+  Discord with the machine code shown in the licence window for an offline key.
+- **No map markers:** PUBG must be in borderless or windowed mode, and you hold the map overlay key on the
+  large map.
+- **No minimap markers:** give it a few seconds in a match; the dot in the minimap's corner shows when it has
+  found it. If your HUD is scaled, use "Calibrate the minimap" on the Map page.
 
 > Third-party input tools are against PUBG's rules and can get an account banned. Use at your own risk.
 
