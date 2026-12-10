@@ -1,29 +1,29 @@
-# KJmouse: PUBG Recoil Controller
+# KJ: PUBG Recoil Controller
 
 **KJ Recoil and Overlay.** Recoil control, an on-screen overlay, map tools and an audio visualizer for
 PUBG: BATTLEGROUNDS, in one small Windows app. App made by KJ.
 
 <p align="center">
-  <img src="docs/media/tour.gif" width="900" alt="A tour of KJmouse: Home, Guns, Loadouts, Keys, Map and Distance, Top overlay, About">
+  <img src="docs/media/tour.gif" width="900" alt="A tour of KJ: Home, Guns, Loadouts, Keys, Map and Distance, Top overlay, Visualizer, About">
 </p>
 
 <p align="center">
   <b>Get a key:</b> message <b>kj4402</b> on Discord &nbsp;·&nbsp;
-  <b><a href="https://github.com/KushJivani/Pubg-recoil-controller/releases/latest">Download KJmouse.exe</a></b> &nbsp;·&nbsp;
+  <b><a href="https://github.com/KushJivani/Pubg-recoil-controller/releases/latest">Download KJ.exe</a></b> &nbsp;·&nbsp;
   <b><a href="docs/media/kj-tour.mp4">Watch the video</a></b>
 </p>
 
-Windows 10 or 11. Nothing to install: one `KJmouse.exe`. A key works on one PC.
+Windows 10 or 11. Nothing to install: one `KJ.exe`. A key works on one PC.
 
 ## Getting started
 
-1. Download `KJmouse.exe` from the [latest release](https://github.com/KushJivani/Pubg-recoil-controller/releases/latest) and start it.
-2. Paste your key (`KJ-XXXX-XXXX-XXXX-XXXX`) and press **Activate**. KJmouse checks it once with its licence
+1. Download `KJ.exe` from the [latest release](https://github.com/KushJivani/Pubg-recoil-controller/releases/latest) and start it.
+2. Paste your key (`KJ-XXXX-XXXX-XXXX-XXXX`) and press **Activate**. KJ checks it once with its licence
    server and then works offline on that PC. A key works on the first PC that activates it.
 3. A short setup follows: Simple or Advanced, your PUBG sensitivity (read from PUBG's own settings file), fire
    and aim keys, your first loadout and the overlay.
 
-KJmouse starts from settings that already work, tuned on the author's PC. Each gun profile remembers the
+KJ starts from settings that already work, tuned on the author's PC. Each gun profile remembers the
 sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivity and the view moves the same.
 
 ## What's in it
@@ -31,7 +31,8 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 <details>
 <summary><b>Recoil control</b></summary>
 
-- Pulls the mouse down while you fire, along a curve for each gun type: AR, SMG, LMG, DMR and Pistol.
+- Pulls the mouse down while you fire, along a curve for each gun type: AR, SMG, LMG, DMR and Pistol. The pull
+  is the same for every sight: no sight settings to keep track of.
 - **Simple mode** shows the pull as sliders with − and + buttons and a short explanation each: overall
   strength, first-shot pull, starting and full pull, time to full pull, sideways pull. **Advanced mode** shows
   every value as an exact number, the curve's points and the per-weapon lists. Both change the same settings;
@@ -45,9 +46,9 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 <details>
 <summary><b>Top overlay</b></summary>
 
-<p align="center"><img src="docs/media/overlay-card.gif" width="900" alt="The top overlay card changing with the gun in hand, sight, stance and state"></p>
+<p align="center"><img src="docs/media/overlay-card.gif" width="900" alt="The top overlay card changing with the gun in hand, fire mode, stance and state"></p>
 
-- A small card at the top of the screen: on or off, your two guns as pictures, sight, stance and fire mode.
+- A small card at the top of the screen: on or off, your two guns as pictures, stance and fire mode.
 - Colours, border, corners, size, position and contents are yours to change; one key hides every overlay.
 </details>
 
@@ -76,7 +77,8 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 <details>
 <summary><b>Themes, profiles and sharing</b></summary>
 
-- Colour themes (KJmouse, Neon, Midnight, Crimson, Gold, Forest, Graphite, High contrast) or your own colours.
+- Colour themes (KJ, Neon, Midnight, Crimson, Gold, Forest, Graphite, High contrast) or your own colours.
+  The M416 logo in the tray and the window takes the theme's colour, and turns grey while output is off.
 - **Share all my settings** makes one code with your guns, loadouts and strengths, and the overlay and map
   look if you want. Never your keys, sensitivity, licence or machine code. Importing shows what is inside
   first, then you replace yours or add the guns.
@@ -93,17 +95,17 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 
 ## Safe on your PC
 
-- **Network:** KJmouse makes no network requests at all, except one when you press Activate with a key.
+- **Network:** KJ makes no network requests at all, except one when you press Activate with a key.
   No update checks, no telemetry, nothing in the background.
 - Reads screen pixels only. It never reads or changes the game's memory and never attaches to the game.
 - No random "humanising": the same input always gives the same pull.
-- Updating keeps everything: start the new `.exe` and it takes over from the old one with your settings
-  (from MousePull and KJ 5.x too).
+- Updating keeps everything: start the new `KJ.exe` and it takes over from the old one with your settings,
+  licence and backups (from KJmouse in 6.0, KJ 5.x and MousePull too). Its Start menu shortcut is called KJ.
 
 ## Troubleshooting
 
 - **"This key is already used on another PC."** A key works on one PC. Message kj4402 on Discord.
-- **"Couldn't reach KJmouse's licence server."** Check your internet and try again, or message kj4402 on
+- **"Couldn't reach KJ's licence server."** Check your internet and try again, or message kj4402 on
   Discord with the machine code shown in the licence window for an offline key.
 - **No map markers:** PUBG must be in borderless or windowed mode, and you hold the map overlay key on the
   large map.
