@@ -85,6 +85,19 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 - Backups of your last saves, restore with one click, import and export as a file.
 </details>
 
+## Beta
+
+New features are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub
+**pre-release**. The newest is [KJ 6.2 beta 1](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.1):
+the Recoil Lab (measure a gun from about 10 wall sprays in Training Mode, then check it), exact per-bullet patterns and
+the Recoil Manager. `KJ.exe` stays the stable app.
+
+- The beta keeps its own copy of your settings (copied from KJ on its first start), uses your licence as it is, and
+  never changes the stable app's settings, Start with Windows or Start menu shortcut.
+- Starting the beta closes `KJ.exe`, and starting `KJ.exe` closes the beta: only one pulls at a time.
+- Every beta feature has an ID (B1, B2 …). The pre-release notes say how to test each one. In the beta, **Beta Lab →
+  Copy feedback report** gives a report to paste in your message (no machine code, key, names or paths in it).
+
 ## Screenshots
 
 | | |
