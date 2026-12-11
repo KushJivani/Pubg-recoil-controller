@@ -88,21 +88,21 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 ## Beta
 
 New features are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub
-**pre-release**. The newest is [KJ 6.2 beta 3](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.3):
-the **Tap and burst Lab** and **speed**. The Recoil Lab now measures single shots (how far each shot climbs, how much the
-game takes back by itself, the time between your taps) and bursts (the shots counted and timed), and with B7 switched on a
-single shot or a burst pulls its measured pattern once per press. Beta Lab gets a **Performance lab** (what each part of KJ
-costs right now, and a quality-or-CPU choice for the screen readers), an **engine benchmark** that explains in plain words
-how steady KJ's timer is and how fast a fire press becomes a move on your PC, and a faster screen copy on the graphics card
-(B9, off until you've tested it). It still has the Overlay Studio (beta 2) and the Recoil Lab, exact patterns and the Recoil
-Manager (beta 1). `KJ.exe` stays the stable app.
+**pre-release**. The newest is [KJ 6.2 beta 4](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.4):
+**the app sees more**. Nine screen readers read PUBG's own screen: the sight you aim through (switched on, it brings back each
+sight's pull from the values KJ stores), your stance, your attachments, the magazine count (shots, fire rate, reloads), your
+guns (a faster weapon reader), the HUD's size from one screenshot, a vehicle, the knocked, spectating and death screens, and the
+inventory, map and menu. Each is **taught once** from your own screen and starts on **Watch only**: Beta Lab shows what it sees,
+how sure it is and what it would do, and nothing changes until you switch it On. It still has the Tap and burst Lab and speed
+(beta 3), the Overlay Studio (beta 2) and the Recoil Lab, exact patterns and the Recoil Manager (beta 1). `KJ.exe` stays the
+stable app.
 
 | | |
 |---|---|
-| ![The Recoil Lab measuring single shots](docs/beta/recoil-lab-single-shots.png) | ![The performance lab and the engine benchmark](docs/beta/performance-lab.png) |
+| ![The screen readers in Beta Lab, on Watch only](docs/beta/screen-readers.png) | ![One-screenshot HUD setup](docs/beta/hud-setup.png) |
 
-- Everything that changes how KJ pulls is off until you switch it on in Beta Lab; with it off every press pulls exactly as in
-  KJ 6.1, and the beta's overlays look exactly like 6.1's at their defaults.
+- Everything that changes how KJ pulls or what its overlays do is off (or on Watch only) until you switch it on in Beta Lab;
+  at the defaults every press pulls exactly as in KJ 6.1, and the beta's overlays look exactly like 6.1's.
 - The beta keeps its own copy of your settings (copied from KJ on its first start), uses your licence as it is, and
   never changes the stable app's settings, Start with Windows or Start menu shortcut.
 - Starting the beta closes `KJ.exe`, and starting `KJ.exe` closes the beta: only one pulls at a time.
