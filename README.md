@@ -88,10 +88,20 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 ## Beta
 
 New features are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub
-**pre-release**. The newest is [KJ 6.2 beta 1](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.1):
-the Recoil Lab (measure a gun from about 10 wall sprays in Training Mode, then check it), exact per-bullet patterns and
-the Recoil Manager. `KJ.exe` stays the stable app.
+**pre-release**. The newest is [KJ 6.2 beta 2](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.2):
+the **Overlay Studio**. Drag the overlay's widgets into rows, style every overlay (fonts, colours, box, border, icons,
+gun pictures, map markers, the distance card, the visualizer's frame), let the overlay dim or hide while you aim or loot,
+switch between whole looks (Classic (6.1), Minimal, Esports, Clean, Bold, High contrast) or share your own as a code,
+test every state over PUBG without firing, and give each monitor its own place with PUBG's HUD kept clear. It still has
+beta 1's Recoil Lab (measure a gun from about 10 wall sprays in Training Mode), exact per-bullet patterns and the Recoil
+Manager. `KJ.exe` stays the stable app.
 
+| | |
+|---|---|
+| ![The Overlay Studio](docs/beta/overlay-studio.png) | ![Looks on the real overlay: Esports with a second row](docs/beta/studio-look-esports.png) |
+
+- At its defaults (the look Classic (6.1)) the beta's overlays look exactly like KJ 6.1's; **Back to Classic** puts that
+  look back in one click.
 - The beta keeps its own copy of your settings (copied from KJ on its first start), uses your licence as it is, and
   never changes the stable app's settings, Start with Windows or Start menu shortcut.
 - Starting the beta closes `KJ.exe`, and starting `KJ.exe` closes the beta: only one pulls at a time.
