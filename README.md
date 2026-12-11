@@ -88,20 +88,21 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 ## Beta
 
 New features are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub
-**pre-release**. The newest is [KJ 6.2 beta 2](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.2):
-the **Overlay Studio**. Drag the overlay's widgets into rows, style every overlay (fonts, colours, box, border, icons,
-gun pictures, map markers, the distance card, the visualizer's frame), let the overlay dim or hide while you aim or loot,
-switch between whole looks (Classic (6.1), Minimal, Esports, Clean, Bold, High contrast) or share your own as a code,
-test every state over PUBG without firing, and give each monitor its own place with PUBG's HUD kept clear. It still has
-beta 1's Recoil Lab (measure a gun from about 10 wall sprays in Training Mode), exact per-bullet patterns and the Recoil
-Manager. `KJ.exe` stays the stable app.
+**pre-release**. The newest is [KJ 6.2 beta 3](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.3):
+the **Tap and burst Lab** and **speed**. The Recoil Lab now measures single shots (how far each shot climbs, how much the
+game takes back by itself, the time between your taps) and bursts (the shots counted and timed), and with B7 switched on a
+single shot or a burst pulls its measured pattern once per press. Beta Lab gets a **Performance lab** (what each part of KJ
+costs right now, and a quality-or-CPU choice for the screen readers), an **engine benchmark** that explains in plain words
+how steady KJ's timer is and how fast a fire press becomes a move on your PC, and a faster screen copy on the graphics card
+(B9, off until you've tested it). It still has the Overlay Studio (beta 2) and the Recoil Lab, exact patterns and the Recoil
+Manager (beta 1). `KJ.exe` stays the stable app.
 
 | | |
 |---|---|
-| ![The Overlay Studio](docs/beta/overlay-studio.png) | ![Looks on the real overlay: Esports with a second row](docs/beta/studio-look-esports.png) |
+| ![The Recoil Lab measuring single shots](docs/beta/recoil-lab-single-shots.png) | ![The performance lab and the engine benchmark](docs/beta/performance-lab.png) |
 
-- At its defaults (the look Classic (6.1)) the beta's overlays look exactly like KJ 6.1's; **Back to Classic** puts that
-  look back in one click.
+- Everything that changes how KJ pulls is off until you switch it on in Beta Lab; with it off every press pulls exactly as in
+  KJ 6.1, and the beta's overlays look exactly like 6.1's at their defaults.
 - The beta keeps its own copy of your settings (copied from KJ on its first start), uses your licence as it is, and
   never changes the stable app's settings, Start with Windows or Start menu shortcut.
 - Starting the beta closes `KJ.exe`, and starting `KJ.exe` closes the beta: only one pulls at a time.
