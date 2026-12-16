@@ -221,7 +221,10 @@ code { font: 500 .88em var(--mono); color: var(--text); }
 .versions { margin-top: clamp(40px, 6vw, 72px); }
 .versions-head { font: 600 clamp(26px, 2.6vw, 34px)/1.05 var(--display); text-transform: uppercase; letter-spacing: .01em; }
 .versions-note { margin-top: 8px; max-width: 64ch; color: var(--muted); }
-.version-list { list-style: none; margin: 20px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.version-group { margin-top: 36px; }
+.version-group-head { display: flex; align-items: baseline; gap: 10px; margin: 0; font: 600 24px/1.1 var(--display); text-transform: uppercase; letter-spacing: .02em; }
+.count { font: 500 12px/1 var(--mono); letter-spacing: .08em; color: var(--muted); }
+.version-list { list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid var(--line); }
 .version { display: grid; grid-template-columns: minmax(0, 1.3fr) 76px minmax(0, 2fr) 236px; gap: 8px 24px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .version-name { font: 600 22px/1.1 var(--display); text-transform: uppercase; letter-spacing: .01em; }
 .version-meta { color: var(--muted); font-size: 15px; font-variant-numeric: tabular-nums; }
@@ -230,7 +233,8 @@ code { font: 500 .88em var(--mono); color: var(--text); }
 .btn-small { min-height: 36px; padding: 0 14px; font-size: 14px; }
 .tag { justify-self: start; padding: 3px 8px 2px; border: 1px solid var(--line); border-radius: 5px; font: 500 11px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .tag-stable { border-color: var(--accent); color: var(--accent); }
-.tag-beta { border-color: var(--beta); color: color-mix(in srgb, var(--beta) 62%, var(--text)); }
+.tag-beta { border-color: color-mix(in srgb, var(--beta) 55%, var(--line)); color: color-mix(in srgb, var(--beta) 62%, var(--text)); }
+.tag-newest { border-color: var(--beta); background: var(--beta); color: #fff; }
 
 /* Safe */
 .safe { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); }

@@ -249,15 +249,16 @@
   /* Every version, newest first: the rows the page ships with, replaced by the live list. */
   function ours(u) { return typeof u === "string" && u.indexOf("https://github.com/" + REPO + "/") === 0 ? u : ""; }
   function renderVersions(live) {
-    var box = $("#version-list");
-    if (!box) return;
-    var newestStable = live.filter(function (r) { return !r.prerelease; })[0];
-    var rows = [];
+    var lists = { releases: $("#version-list-releases"), betas: $("#version-list-betas") };
+    if (!lists.releases || !lists.betas) return;
+    var rows = { releases: [], betas: [] };
     live.forEach(function (r) {
       var exe = (r.assets || []).filter(function (a) { return /\.exe$/i.test(a.name) && ours(a.url); })[0];
       if (!exe) return;
       var video = (r.assets || []).filter(function (a) { return /\.mp4$/i.test(a.name) && ours(a.url); })[0];
-      var kind = r.prerelease ? "Beta" : (newestStable && r.tag_name === newestStable.tag_name ? "Stable" : "Older");
+      var key = r.prerelease ? "betas" : "releases", first = rows[key].length === 0;
+      // The newest release is the stable app; the newest beta is marked too.
+      var kind = key === "betas" ? (first ? "Newest" : "Beta") : (first ? "Stable" : "Older");
       var li = make("li", "version");
       li.appendChild(make("span", "version-name", r.name || r.tag_name));
       li.appendChild(make("span", "tag tag-" + kind.toLowerCase(), kind));
@@ -271,11 +272,14 @@
       if (video) { var v = make("a", "text-link", "Video"); v.href = video.url; act.appendChild(v); }
       if (ours(r.html_url)) { var n = make("a", "text-link", "Notes"); n.href = r.html_url; act.appendChild(n); }
       li.appendChild(act);
-      rows.push(li);
+      rows[key].push(li);
     });
-    if (!rows.length) return;
-    box.textContent = "";
-    rows.forEach(function (li) { box.appendChild(li); });
+    ["releases", "betas"].forEach(function (key) {
+      if (!rows[key].length) return;
+      lists[key].textContent = "";
+      rows[key].forEach(function (li) { lists[key].appendChild(li); });
+      fill("[data-count-" + key + "]", String(rows[key].length));
+    });
   }
 
   if (window.fetch) {
