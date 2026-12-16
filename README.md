@@ -88,18 +88,25 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 ## Beta
 
 New features are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub
-**pre-release**. The newest is [KJ 6.2 beta 7](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.7):
+**pre-release**. The newest is [KJ 6.2 beta 8](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.8):
+**a new window**. A sidebar with six groups (Play, Recoil, Overlay, Map, Keys, App), one job per page, the main settings
+first and the rest in sections that stay folded until you open them; a search box (Ctrl+K) that finds every setting, key and
+beta feature; a short tray menu; and every beta feature on the page it belongs to, with *App › Beta* as the index. A page
+opens in about 10 ms and a wheel notch takes about 4 ms (measured on the real window on the test PC; the table, next to the
+old window's figures, is in the pre-release notes). Every setting of the old window is there, and *App › Appearance* →
+**Classic layout** brings the old window back. What KJ does in the game did not change. Measured on default settings with
+PUBG closed, not yet in a match. Beta 7 was
 **repairs for what was reported from matches with beta 6**. The large map's markers keep up with a map you drag or zoom, the
 minimap is found again at once after it was hidden, and holding the map overlay key in play no longer costs speed (**B52**, on
 by default; off reads the map as beta 6 did); the window no longer waits while Fast capture (B9) works. Measured on drawn
 screens, not yet in a match. Beta 6 added
 **the bigger minimap**: KJ looks for PUBG's bigger minimap on the screen and draws the minimap markers inside it (**B50**, on
-by default), and the key for the large map's markers can be a toggle instead of a key you hold (**B51**: *Keys* page → Map
-overlay → **Toggle**). Beta 5 added **map and match tools**. It has **B26, a rebuilt minimap tracker** to compare with
+by default), and the key for the large map's markers can be a toggle instead of a key you hold (**B51**: *Map › Large map*
+→ The map key → **Toggle**). Beta 5 added **map and match tools**. It has **B26, a rebuilt minimap tracker** to compare with
 the current one: on 34 minimap pictures
 taken from recorded video the current tracker locked on none and v2 on 27. In live matches the current tracker does find
-the normal minimap, so recorded pictures are harder than the live screen. To try v2: *Map & Distance* → **Minimap markers**
-on, then *Beta Lab* → **B26** → **On**. Also in beta 5: a landing planner (the jump point on the
+the normal minimap, so recorded pictures are harder than the live screen. To try v2: *Map › Minimap* → **Show markers on
+the minimap** on, then **B26** on the same page → **On**. Also in beta 5: a landing planner (the jump point on the
 plane's path closest to your target), a route ruler with times from speeds you measure yourself, your own mortar height table,
 the zone timer read from PUBG's HUD and shown bigger (only what PUBG shows), and marker packs you can share as a file or a code.
 It still has the screen readers (beta 4), the Tap and burst Lab and speed (beta 3), the Overlay Studio (beta 2) and the Recoil
@@ -107,18 +114,19 @@ Lab, exact patterns and the Recoil Manager (beta 1). `KJ.exe` stays the stable a
 
 | | |
 |---|---|
-| ![B26 in Beta Lab: the minimap tracker v2, with what was measured on minimap pictures from recorded video](docs/beta/minimap-v2.png) | ![The landing planner on PUBG's large map (a drawn scene)](docs/beta/map-landing.png) |
+| ![The beta's new window: Recoil, Guns, with the sidebar's groups and the folded sections](docs/beta/new-window.png) | ![Search in the new window: Enter goes to the setting and marks it](docs/beta/new-window-search.png) |
+| ![The beta's index of every beta feature: ID, state, switch and where it lives](docs/beta/new-window-beta.png) | ![The landing planner on PUBG's large map (a drawn scene)](docs/beta/map-landing.png) |
 
 - Everything that changes how KJ pulls or what its overlays do is off (or on Watch only, or acts only when you use it) until
-  you switch it on in Beta Lab;
+  you switch it on (each feature on its own page; *App › Beta* lists them all);
   at the defaults every press pulls exactly as in KJ 6.1, and the beta's overlays look exactly like 6.1's. Two switches that
   change how the map is read are on: B50 (since beta 6) and B52 (since beta 7). With the normal minimap in view and a large
   map that stands still they draw what KJ 6.1 draws; they do more where 6.1 loses the minimap or trails a moving map.
 - The beta keeps its own copy of your settings (copied from KJ on its first start), uses your licence as it is, and
   never changes the stable app's settings, Start with Windows or Start menu shortcut.
 - Starting the beta closes `KJ.exe`, and starting `KJ.exe` closes the beta: only one pulls at a time.
-- Every beta feature has an ID (B1, B2 …). The pre-release notes say how to test each one. In the beta, **Beta Lab →
-  Copy feedback report** gives a report to paste in your message (no machine code, key, names or paths in it).
+- Every beta feature has an ID (B1, B2 …). The pre-release notes say how to test each one. In the beta, **App › Beta →
+  Feedback report → Copy it** gives a report to paste in your message (no machine code, key, names or paths in it).
 
 ## Screenshots
 
