@@ -221,7 +221,9 @@
   }
   function useReleases(all) {
     if (!Array.isArray(all)) return;
-    var live = all.filter(function (r) { return !r.draft; });
+    var live = all.filter(function (r) { return !r.draft; })
+      .sort(function (a, b) { return new Date(b.published_at) - new Date(a.published_at); });
+    renderVersions(live);
     var stable = live.filter(function (r) { return !r.prerelease; })[0];
     var beta = live.filter(function (r) { return r.prerelease; })[0];
     if (stable) {
@@ -244,20 +246,52 @@
       $all("[data-beta-link]").forEach(function (a) { a.href = beta.html_url; });
     }
   }
+  /* Every version, newest first: the rows the page ships with, replaced by the live list. */
+  function ours(u) { return typeof u === "string" && u.indexOf("https://github.com/" + REPO + "/") === 0 ? u : ""; }
+  function renderVersions(live) {
+    var box = $("#version-list");
+    if (!box) return;
+    var newestStable = live.filter(function (r) { return !r.prerelease; })[0];
+    var rows = [];
+    live.forEach(function (r) {
+      var exe = (r.assets || []).filter(function (a) { return /\.exe$/i.test(a.name) && ours(a.url); })[0];
+      if (!exe) return;
+      var video = (r.assets || []).filter(function (a) { return /\.mp4$/i.test(a.name) && ours(a.url); })[0];
+      var kind = r.prerelease ? "Beta" : (newestStable && r.tag_name === newestStable.tag_name ? "Stable" : "Older");
+      var li = make("li", "version");
+      li.appendChild(make("span", "version-name", r.name || r.tag_name));
+      li.appendChild(make("span", "tag tag-" + kind.toLowerCase(), kind));
+      var meta = make("span", "version-meta", day(r.published_at) + " \u00B7 " + megabytes(exe.size) + " \u00B7 ");
+      meta.appendChild(make("code", null, exe.name));
+      li.appendChild(meta);
+      var act = make("span", "version-actions");
+      var dl = make("a", "btn btn-small", "Download");
+      dl.href = exe.url;
+      act.appendChild(dl);
+      if (video) { var v = make("a", "text-link", "Video"); v.href = video.url; act.appendChild(v); }
+      if (ours(r.html_url)) { var n = make("a", "text-link", "Notes"); n.href = r.html_url; act.appendChild(n); }
+      li.appendChild(act);
+      rows.push(li);
+    });
+    if (!rows.length) return;
+    box.textContent = "";
+    rows.forEach(function (li) { box.appendChild(li); });
+  }
+
   if (window.fetch) {
     var cached = null;
-    try { cached = JSON.parse(sessionStorage.getItem("kj-releases") || "null"); } catch (e) {}
+    try { cached = JSON.parse(sessionStorage.getItem("kj-releases-2") || "null"); } catch (e) {}
     if (cached) useReleases(cached);
-    else fetch("https://api.github.com/repos/" + REPO + "/releases?per_page=15", { headers: { Accept: "application/vnd.github+json" } })
+    else fetch("https://api.github.com/repos/" + REPO + "/releases?per_page=100", { headers: { Accept: "application/vnd.github+json" } })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (all) {
         if (!all) return;
         var slim = all.map(function (r) {
           return { name: r.name, tag_name: r.tag_name, draft: r.draft, prerelease: r.prerelease, html_url: r.html_url,
                    published_at: r.published_at,
-                   assets: (r.assets || []).map(function (a) { return { name: a.name, size: a.size, digest: a.digest }; }) };
+                   assets: (r.assets || []).map(function (a) { return { name: a.name, size: a.size, digest: a.digest, url: a.browser_download_url }; }) };
         });
-        try { sessionStorage.setItem("kj-releases", JSON.stringify(slim)); } catch (e) {}
+        try { sessionStorage.setItem("kj-releases-2", JSON.stringify(slim)); } catch (e) {}
         useReleases(slim);
       })
       .catch(function () {});
