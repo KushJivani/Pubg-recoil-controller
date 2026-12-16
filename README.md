@@ -88,11 +88,14 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 ## Beta
 
 New features are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub
-**pre-release**. The newest is [KJ 6.2 beta 6](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.6):
-**the bigger minimap**. KJ looks for PUBG's bigger minimap on the screen and draws the minimap markers inside it (**B50**, on
+**pre-release**. The newest is [KJ 6.2 beta 7](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.7):
+**repairs for what was reported from matches with beta 6**. The large map's markers keep up with a map you drag or zoom, the
+minimap is found again at once after it was hidden, and holding the map overlay key in play no longer costs speed (**B52**, on
+by default; off reads the map as beta 6 did); the window no longer waits while Fast capture (B9) works. Measured on drawn
+screens, not yet in a match. Beta 6 added
+**the bigger minimap**: KJ looks for PUBG's bigger minimap on the screen and draws the minimap markers inside it (**B50**, on
 by default), and the key for the large map's markers can be a toggle instead of a key you hold (**B51**: *Keys* page → Map
-overlay → **Toggle**). Beta 6 was released early, while a match was running on the test PC: only part of the tests ran before
-it, and its notes say which. Beta 5 added **map and match tools**. It has **B26, a rebuilt minimap tracker** to compare with
+overlay → **Toggle**). Beta 5 added **map and match tools**. It has **B26, a rebuilt minimap tracker** to compare with
 the current one: on 34 minimap pictures
 taken from recorded video the current tracker locked on none and v2 on 27. In live matches the current tracker does find
 the normal minimap, so recorded pictures are harder than the live screen. To try v2: *Map & Distance* → **Minimap markers**
@@ -108,9 +111,9 @@ Lab, exact patterns and the Recoil Manager (beta 1). `KJ.exe` stays the stable a
 
 - Everything that changes how KJ pulls or what its overlays do is off (or on Watch only, or acts only when you use it) until
   you switch it on in Beta Lab;
-  at the defaults every press pulls exactly as in KJ 6.1, and the beta's overlays look exactly like 6.1's. One switch is on
-  since beta 6: B50. With the normal minimap it reads the same pixels as KJ 6.1, and it only does more where 6.1 loses the
-  minimap: the bigger size, and a map that moves fast, as in the plane.
+  at the defaults every press pulls exactly as in KJ 6.1, and the beta's overlays look exactly like 6.1's. Two switches that
+  change how the map is read are on: B50 (since beta 6) and B52 (since beta 7). With the normal minimap in view and a large
+  map that stands still they draw what KJ 6.1 draws; they do more where 6.1 loses the minimap or trails a moving map.
 - The beta keeps its own copy of your settings (copied from KJ on its first start), uses your licence as it is, and
   never changes the stable app's settings, Start with Windows or Start menu shortcut.
 - Starting the beta closes `KJ.exe`, and starting `KJ.exe` closes the beta: only one pulls at a time.
