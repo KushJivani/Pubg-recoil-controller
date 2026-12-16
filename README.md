@@ -89,9 +89,10 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 
 New features are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub
 **pre-release**. The newest is [KJ 6.2 beta 5](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.5):
-**map and match tools**. The most important item is **B26, a rebuilt minimap tracker**: on 34 real battle royale minimaps the
-current tracker locked on none and v2 locked on 27. To try it: *Map &
-Distance* → **Minimap markers** on, then *Beta Lab* → **B26** → **On**. Also new: a landing planner (the jump point on the
+**map and match tools**. It has **B26, a rebuilt minimap tracker** to compare with the current one: on 34 minimap pictures
+taken from recorded video the current tracker locked on none and v2 on 27. In live matches the current tracker does find
+the normal minimap, so recorded pictures are harder than the live screen. To try v2: *Map & Distance* → **Minimap markers**
+on, then *Beta Lab* → **B26** → **On**. Also new: a landing planner (the jump point on the
 plane's path closest to your target), a route ruler with times from speeds you measure yourself, your own mortar height table,
 the zone timer read from PUBG's HUD and shown bigger (only what PUBG shows), and marker packs you can share as a file or a code.
 It still has the screen readers (beta 4), the Tap and burst Lab and speed (beta 3), the Overlay Studio (beta 2) and the Recoil
@@ -99,7 +100,7 @@ Lab, exact patterns and the Recoil Manager (beta 1). `KJ.exe` stays the stable a
 
 | | |
 |---|---|
-| ![B26 in Beta Lab: the minimap tracker v2, with what was measured on real minimaps](docs/beta/minimap-v2.png) | ![The landing planner on PUBG's large map (a drawn scene)](docs/beta/map-landing.png) |
+| ![B26 in Beta Lab: the minimap tracker v2, with what was measured on minimap pictures from recorded video](docs/beta/minimap-v2.png) | ![The landing planner on PUBG's large map (a drawn scene)](docs/beta/map-landing.png) |
 
 - Everything that changes how KJ pulls or what its overlays do is off (or on Watch only, or acts only when you use it) until
   you switch it on in Beta Lab;
