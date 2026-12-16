@@ -88,21 +88,24 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 ## Beta
 
 New features are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub
-**pre-release**. The newest is [KJ 6.2 beta 4](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.4):
-**the app sees more**. Nine screen readers read PUBG's own screen: the sight you aim through (switched on, it brings back each
-sight's pull from the values KJ stores), your stance, your attachments, the magazine count (shots, fire rate, reloads), your
-guns (a faster weapon reader), the HUD's size from one screenshot, a vehicle, the knocked, spectating and death screens, and the
-inventory, map and menu. Each is **taught once** from your own screen and starts on **Watch only**: Beta Lab shows what it sees,
-how sure it is and what it would do, and nothing changes until you switch it On. It still has the Tap and burst Lab and speed
-(beta 3), the Overlay Studio (beta 2) and the Recoil Lab, exact patterns and the Recoil Manager (beta 1). `KJ.exe` stays the
-stable app.
+**pre-release**. The newest is [KJ 6.2 beta 5](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.5):
+**map and match tools**. The most important item is **B26, a rebuilt minimap tracker**: on 34 real battle royale minimaps the
+current tracker locked on none and v2 locked on 27. To try it: *Map &
+Distance* → **Minimap markers** on, then *Beta Lab* → **B26** → **On**. Also new: a landing planner (the jump point on the
+plane's path closest to your target), a route ruler with times from speeds you measure yourself, your own mortar height table,
+the zone timer read from PUBG's HUD and shown bigger (only what PUBG shows), and marker packs you can share as a file or a code.
+It still has the screen readers (beta 4), the Tap and burst Lab and speed (beta 3), the Overlay Studio (beta 2) and the Recoil
+Lab, exact patterns and the Recoil Manager (beta 1). `KJ.exe` stays the stable app.
 
 | | |
 |---|---|
-| ![The screen readers in Beta Lab, on Watch only](docs/beta/screen-readers.png) | ![One-screenshot HUD setup](docs/beta/hud-setup.png) |
+| ![B26 in Beta Lab: the minimap tracker v2, with what was measured on real minimaps](docs/beta/minimap-v2.png) | ![The landing planner on PUBG's large map (a drawn scene)](docs/beta/map-landing.png) |
 
-- Everything that changes how KJ pulls or what its overlays do is off (or on Watch only) until you switch it on in Beta Lab;
+- Everything that changes how KJ pulls or what its overlays do is off (or on Watch only, or acts only when you use it) until
+  you switch it on in Beta Lab;
   at the defaults every press pulls exactly as in KJ 6.1, and the beta's overlays look exactly like 6.1's.
+- Known issue in beta 5: with PUBG's bigger minimap (the N key) KJ keeps searching for the minimap. The fix is coming in the
+  next beta; until then, try B26 with the normal minimap.
 - The beta keeps its own copy of your settings (copied from KJ on its first start), uses your licence as it is, and
   never changes the stable app's settings, Start with Windows or Start menu shortcut.
 - Starting the beta closes `KJ.exe`, and starting `KJ.exe` closes the beta: only one pulls at a time.
