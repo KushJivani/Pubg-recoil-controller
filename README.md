@@ -88,7 +88,9 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 ## Beta
 
 New things are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub **pre-release**. The newest
-is [KJ 6.2 beta 10](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.10):
+is [KJ 6.2 beta 11](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.11). It is beta 10 with one
+repair: the distance and mortar calculator now also works with *Faster screen pictures* switched on (KJ's own distance window
+used to hide the map from KJ's map reader, and a measurement was cancelled a moment after point A). What beta 10 brought:
 
 - **A new menu.** Six places: Home, Guns, Map, Overlay, Keys and Settings. Each is a few cards with a picture and one sentence.
   Click a card and it opens with the few settings that matter; the rest is behind "+" lines, and the search box (Ctrl+K)
