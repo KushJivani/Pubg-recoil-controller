@@ -88,10 +88,16 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 ## Beta
 
 New things are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub **pre-release**. The newest
-is [KJ 6.2 beta 12](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.12). It is beta 10 with two
-changes. The distance and mortar calculator now also works with *Faster screen pictures* switched on (KJ's own distance window
-used to hide the map from KJ's map reader, and a measurement was cancelled a moment after point A). And the legend is gone from
-the big map: the list of the kinds of marks at the bottom left, together with its switch. What beta 10 brought:
+is [KJ 6.2 beta 13](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.13). Since beta 10 it has gained:
+
+- **Calibrate a gun: no recoil.** One button (*Guns › Measure a gun*). KJ says each step in the game: hold still, empty 10 magazines
+  at a wall in Training Mode, then 3 more while it pulls. It saves the result and uses it by itself.
+- **Rapid fire, an auto clicker (off until you switch it on).** Hold the right mouse button, then the left: KJ clicks at the pace
+  you set, from 20 to 1000 ms, until you let go (*Guns › Recoil › Rapid fire*).
+- The distance and mortar calculator also works with *Faster screen pictures* switched on.
+- The legend is gone from the big map: the list of the kinds of marks at the bottom left, together with its switch.
+
+Neither the calibration nor rapid fire has been tried in the game yet. What beta 10 brought:
 
 - **A new menu.** Six places: Home, Guns, Map, Overlay, Keys and Settings. Each is a few cards with a picture and one sentence.
   Click a card and it opens with the few settings that matter; the rest is behind "+" lines, and the search box (Ctrl+K)
