@@ -177,16 +177,43 @@
     if (sec) sec.hidden = true;
   }
 
-  /* A clip behind the title, when one is set in clips.js. */
-  if (cfg.heroVideo) {
+  /* Clips behind the title, when set in clips.js: one, or several that play in turn (each twice). With reduced motion
+     asked for, the first one's still picture instead. */
+  var heroList = [].concat(cfg.heroVideo || []).filter(function (v) { return v && (v.src || typeof v === "string"); })
+    .map(function (v) { return typeof v === "string" ? { src: v } : v; });
+  if (heroList.length) {
     var box = $(".hero-video"), hv = box && $("video", box);
     var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (hv && !calm) {
-      hv.src = cfg.heroVideo;
+    if (hv) {
+      var at = 0, plays = 0;
+      var load = function () {
+        hv.src = heroList[at].src;
+        if (heroList[at].poster) hv.poster = heroList[at].poster;
+      };
+      load();
       box.hidden = false;
       $(".hero").classList.add("hero-has-video");
-      var hp = hv.play();
-      if (hp && hp.catch) hp.catch(function () {});
+      if (!calm) {
+        hv.addEventListener("ended", function () {
+          plays++;
+          if (heroList.length > 1 && plays % 2 === 0) {
+            hv.classList.add("fading");
+            setTimeout(function () {
+              at = (at + 1) % heroList.length;
+              load();
+              var p2 = hv.play();
+              if (p2 && p2.catch) p2.catch(function () {});
+              hv.classList.remove("fading");
+            }, 450);
+          } else {
+            hv.currentTime = 0;
+            var p1 = hv.play();
+            if (p1 && p1.catch) p1.catch(function () {});
+          }
+        });
+        var hp = hv.play();
+        if (hp && hp.catch) hp.catch(function () {});
+      }
     }
   }
 

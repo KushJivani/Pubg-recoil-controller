@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/kj-wordmark.png" height="110" alt="KJ"></p>
+
 # KJ: PUBG Recoil Controller
 
 **KJ Recoil and Overlay.** Recoil control, an on-screen overlay, map tools and an audio visualizer for
@@ -88,11 +90,15 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 ## Beta
 
 New things are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub **pre-release**. The newest
-is [KJ 6.2 beta 15](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.15). Since beta 10 it has gained:
+is [KJ 6.2 beta 16](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.16). Since beta 10 it has gained:
 
+- **Auto recoil control (off until you switch it on).** KJ picks the pull from everything it reads on the screen (gun,
+  attachments, sight, stance) and tunes each gun's pull from your sprays in matches, a few percent a spray (*Guns › Auto recoil
+  control*, or its switch on Home).
 - **Scope zoom (off until you switch it on).** Aim and press the zoom key: a round lens fixed in the middle of the screen shows
   the middle 1.5, 2, 3 or 4 times larger, one step a press, with a plus sign over the very middle (*Overlay › Scope zoom*). Beta 15
-  stopped it drifting. It is Windows' own enlargement of PUBG's picture, so it can't add detail.
+  stopped it drifting; beta 16 adds a sharp picture of KJ's own (once Windows allows it). It can't add detail PUBG didn't draw.
+- **A bigger window and the new logo:** the window starts at least 125 % large, and the logo is the letters KJ in 3D.
 - **Calibrate a gun: no recoil.** One button (*Guns › Measure a gun*). KJ says each step in the game: hold still, empty 10 magazines
   at a wall in Training Mode, then 3 more while it pulls. It saves the result and uses it by itself.
 - **Rapid fire, an auto clicker (off until you switch it on).** Hold the right mouse button, then the left: KJ clicks at the pace
@@ -100,7 +106,7 @@ is [KJ 6.2 beta 15](https://github.com/KushJivani/Pubg-recoil-controller/release
 - The distance and mortar calculator also works with *Faster screen pictures* switched on.
 - The legend is gone from the big map: the list of the kinds of marks at the bottom left, together with its switch.
 
-None of the scope zoom, the calibration and rapid fire has been tried in the game yet. What beta 10 brought:
+None of auto recoil control, the scope zoom, the calibration and rapid fire has been tried in a match yet. What beta 10 brought:
 
 - **A new menu.** Six places: Home, Guns, Map, Overlay, Keys and Settings. Each is a few cards with a picture and one sentence.
   Click a card and it opens with the few settings that matter; the rest is behind "+" lines, and the search box (Ctrl+K)

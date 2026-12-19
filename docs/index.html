@@ -10,7 +10,8 @@
 <meta property="og:title" content="KJ Recoil and Overlay">
 <meta property="og:description" content="Recoil control, an on-screen overlay, map tools and an audio visualizer for PUBG: BATTLEGROUNDS, in one small Windows app.">
 <meta property="og:image" content="https://kushjivani.github.io/Pubg-recoil-controller/screenshots/home.png">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/kj-icon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/kj-icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Barlow:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
@@ -19,18 +20,11 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- KJ's logo: the M416 outline from the app, in its own units. -->
-<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
-  <symbol id="m416-s" viewBox="0 3 100 41" overflow="visible">
-    <path vector-effect="non-scaling-stroke" d="M1 9.84 L19 10.56 L19 11.76 L26 11.76 L26 7.92 L27.6 7.92 L27.6 4.32 L85 4.32 L85 12.96 L92.4 12.96 L92.4 11.76 L99 11.76 L99 17.04 L92.4 17.04 L92.4 15.84 L85 15.84 L85 19.2 L56 19.2 L56 23.28 C57.4 29.28 58.8 35.28 61.4 40.32 L53.6 42.24 C51.4 36.72 49.6 29.52 48.6 23.28 L48 26.88 L41.4 26.88 L37.2 37.92 L30.8 36.72 C31.6 31.2 32.6 26.4 33.8 22.8 L29.6 20.88 L26 18.72 L26 17.04 L19 17.04 L19 18.96 L5.6 26.16 L1.8 27.6 Z"/>
-  </symbol>
-</svg>
 
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#top" aria-label="KJ, back to the top">
-      <span class="tile"><svg aria-hidden="true"><use href="#m416-s"/></svg></span>
-      <span class="brand-name">KJ</span>
+      <img class="brand-logo" src="assets/kj-wordmark.png" alt="KJ" width="512" height="367">
     </a>
     <nav class="menu" id="menu" aria-label="Sections">
       <a href="#features">Features</a>
@@ -48,13 +42,10 @@
 
 <section class="hero" id="top">
   <div class="hero-video" hidden>
-    <video muted loop playsinline preload="none" aria-hidden="true"></video>
+    <video muted playsinline preload="none" aria-hidden="true"></video>
   </div>
   <div class="wrap hero-in">
-    <svg class="hero-rifle" viewBox="0 -0.6 100 44" aria-hidden="true" focusable="false">
-      <path pathLength="1" d="M1 9.84 L19 10.56 L19 11.76 L26 11.76 L26 7.92 L27.6 7.92 L27.6 4.32 L29 4.32 L29.6 1.2 L32.6 1.2 L33.2 4.32 L78.4 4.32 L79 0.72 L82 0.72 L82.6 4.32 L85 4.32 L85 12.96 L92.4 12.96 L92.4 11.76 L99 11.76 L99 17.04 L92.4 17.04 L92.4 15.84 L85 15.84 L85 19.2 L56 19.2 L56 23.28 C57.4 29.28 58.8 35.28 61.4 40.32 L53.6 42.24 C51.4 36.72 49.6 29.52 48.6 23.28 L48 26.88 L41.4 26.88 L37.2 37.92 L30.8 36.72 C31.6 31.2 32.6 26.4 33.8 22.8 L29.6 20.88 L26 18.72 L26 17.04 L19 17.04 L19 18.96 L5.6 26.16 L1.8 27.6 Z"/>
-      <path pathLength="1" d="M27.6 7.92 L85 7.92"/>
-    </svg>
+    <img class="hero-mark" src="assets/kj-wordmark.png" alt="" width="512" height="367">
     <div class="hero-copy">
       <p class="label">PUBG: BATTLEGROUNDS · Windows 10 and 11</p>
       <h1>Recoil control and overlay for PUBG</h1>
@@ -206,6 +197,11 @@
     </header>
 
     <ol class="betas">
+      <li>
+        <p class="label">6.2 beta 16</p>
+        <h3>Auto recoil control, a sharper zoom, a bigger window</h3>
+        <p>Auto recoil control, off until you switch it on: KJ picks the pull from everything it reads on the screen (gun, attachments, sight, stance) and tunes each gun's pull from your sprays in matches, a few percent a spray. The scope zoom gets a sharp picture: KJ takes PUBG's own picture from Windows and enlarges it more crisply (Windows has to allow it first). The window starts bigger, and the logo is now KJ in 3D. Checked in memory; not yet tried in a match.</p>
+      </li>
       <li>
         <p class="label">6.2 beta 15</p>
         <h3>Scope zoom, fixed in the middle</h3>
@@ -359,7 +355,8 @@
         <h4 class="version-group-head">Betas <span class="count" data-count-betas></span></h4>
         <ul class="version-list" id="version-list-betas">
         <!-- betas:start -->
-        <li class="version"><span class="version-name">KJ 6.2 beta 15</span><span class="tag tag-newest">Newest</span><span class="version-meta">19 Dec 2026 · 51.0 MB · <code>KJ-Beta.exe</code></span><span class="version-actions"><a class="btn btn-small" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/download/v6.2-beta.15/KJ-Beta.exe">Download</a><a class="text-link" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/download/v6.2-beta.15/KJ-tour.mp4">Video</a><a class="text-link" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.15">Notes</a></span></li>
+        <li class="version"><span class="version-name">KJ 6.2 beta 16</span><span class="tag tag-newest">Newest</span><span class="version-meta">19 Dec 2026 · 51.1 MB · <code>KJ-Beta.exe</code></span><span class="version-actions"><a class="btn btn-small" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/download/v6.2-beta.16/KJ-Beta.exe">Download</a><a class="text-link" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/download/v6.2-beta.16/KJ-tour.mp4">Video</a><a class="text-link" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.16">Notes</a></span></li>
+        <li class="version"><span class="version-name">KJ 6.2 beta 15</span><span class="tag tag-beta">Beta</span><span class="version-meta">19 Dec 2026 · 51.0 MB · <code>KJ-Beta.exe</code></span><span class="version-actions"><a class="btn btn-small" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/download/v6.2-beta.15/KJ-Beta.exe">Download</a><a class="text-link" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/download/v6.2-beta.15/KJ-tour.mp4">Video</a><a class="text-link" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.15">Notes</a></span></li>
         <li class="version"><span class="version-name">KJ 6.2 beta 14</span><span class="tag tag-beta">Beta</span><span class="version-meta">19 Dec 2026 · 51.0 MB · <code>KJ-Beta.exe</code></span><span class="version-actions"><a class="btn btn-small" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/download/v6.2-beta.14/KJ-Beta.exe">Download</a><a class="text-link" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/download/v6.2-beta.14/KJ-tour.mp4">Video</a><a class="text-link" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.14">Notes</a></span></li>
         <li class="version"><span class="version-name">KJ 6.2 beta 13</span><span class="tag tag-beta">Beta</span><span class="version-meta">19 Dec 2026 · 51.0 MB · <code>KJ-Beta.exe</code></span><span class="version-actions"><a class="btn btn-small" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/download/v6.2-beta.13/KJ-Beta.exe">Download</a><a class="text-link" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/download/v6.2-beta.13/KJ-tour.mp4">Video</a><a class="text-link" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.13">Notes</a></span></li>
         <li class="version"><span class="version-name">KJ 6.2 beta 12</span><span class="tag tag-beta">Beta</span><span class="version-meta">19 Dec 2026 · 50.9 MB · <code>KJ-Beta.exe</code></span><span class="version-actions"><a class="btn btn-small" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/download/v6.2-beta.12/KJ-Beta.exe">Download</a><a class="text-link" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/download/v6.2-beta.12/KJ-tour.mp4">Video</a><a class="text-link" href="https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.12">Notes</a></span></li>
@@ -439,8 +436,7 @@
 <footer class="foot">
   <div class="wrap foot-in">
     <a class="brand" href="#top" aria-label="KJ, back to the top">
-      <span class="tile"><svg aria-hidden="true"><use href="#m416-s"/></svg></span>
-      <span class="brand-name">KJ</span>
+      <img class="brand-logo" src="assets/kj-wordmark.png" alt="KJ" width="512" height="367">
     </a>
     <p>App made by KJ. KJ is not affiliated with KRAFTON or PUBG: BATTLEGROUNDS.</p>
     <p class="foot-links"><a href="https://github.com/KushJivani/Pubg-recoil-controller">GitHub</a><a href="https://github.com/KushJivani/Pubg-recoil-controller/releases">Releases</a></p>

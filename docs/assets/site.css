@@ -74,6 +74,8 @@ code { font: 500 .88em var(--mono); color: var(--text); }
 .top-in { display: flex; align-items: center; gap: 28px; height: 60px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
 .brand-name { font: 600 24px/1 var(--display); letter-spacing: .03em; }
+/* 6.2-beta.16: the logo is the letters KJ in 3D (a picture with its own light face and coloured side). */
+.brand-logo { display: block; height: 34px; width: auto; }
 .tile { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 16%; background: var(--tile); transition: background-color .25s; }
 .tile svg { width: 84%; height: 60%; fill: none; stroke: #fff; stroke-width: 1.7px; stroke-linejoin: round; }
 .menu { display: flex; gap: 4px; margin-left: 12px; margin-right: auto; }
@@ -86,7 +88,11 @@ code { font: 500 .88em var(--mono); color: var(--text); }
 .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
 .hero-video { position: absolute; inset: 0; z-index: 0; }
 .hero-video video { width: 100%; height: 100%; object-fit: cover; }
-.hero-video::after { content: ""; position: absolute; inset: 0; background: var(--bg); opacity: .78; }
+/* Dark behind the words on the left, the clip clearer on the right. */
+.hero-video::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--bg) 94%, transparent) 0%, color-mix(in srgb, var(--bg) 84%, transparent) 42%, color-mix(in srgb, var(--bg) 46%, transparent) 100%); }
+.hero-video video { transition: opacity .5s; }
+.hero-video video.fading { opacity: 0; }
 .hero-in { position: relative; padding-top: clamp(44px, 7vw, 96px); }
 .hero-copy { position: relative; z-index: 2; max-width: 680px; display: grid; gap: 22px; }
 .hero h1 {
@@ -104,6 +110,8 @@ code { font: 500 .88em var(--mono); color: var(--text); }
   fill: none; stroke: color-mix(in srgb, var(--muted) 62%, var(--bg)); stroke-width: .2; stroke-linejoin: round; stroke-linecap: round;
 }
 .hero-has-video .hero-rifle { display: none; }
+.hero-mark { position: absolute; z-index: 1; left: calc(var(--gutter) + min(50vw, 700px)); top: calc(clamp(44px, 7vw, 96px) + 40px); width: min(30vw, 420px); height: auto; opacity: .9; }
+.hero-has-video .hero-mark { display: none; }
 .hero-shot { position: relative; z-index: 2; margin: clamp(40px, 6vw, 76px) 0 0; }
 
 /* App screenshots are 1400 x 940 pictures with a caption; the app's window sits at 88,103 and is 1224 x 790.
@@ -290,6 +298,7 @@ details p { padding: 0 0 18px; color: var(--muted); max-width: 64ch; }
   .facts-grid > div:nth-child(n+4) { border-top: 1px solid var(--line); }
   .reel, .dl-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-rifle { display: none; }
+  .hero-mark { display: none; }
 }
 @media (max-width: 760px) {
   body { font-size: 16px; }

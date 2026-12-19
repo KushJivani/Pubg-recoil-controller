@@ -7,11 +7,28 @@
    poster  for a video: the picture shown before it plays (optional but looks better)
    note    one sentence under the player (optional)
 
-   heroVideo: a short, muted clip that loops behind the title at the top of the page,
-   for example "clips/hero.mp4". Leave it empty for the plain background. */
+   heroVideo: short, muted clips that play behind the title at the top of the page, in turn: a list of
+   { src, poster }, or one "clips/hero.mp4". Leave it empty for the plain background. */
 window.KJ_SITE = {
-  heroVideo: "",
+  heroVideo: [
+    { src: "clips/bg-zoom.mp4", poster: "clips/bg-zoom.jpg" },
+    { src: "clips/bg-recoil.mp4", poster: "clips/bg-recoil.jpg" }
+  ],
   clips: [
+    {
+      title: "Scope zoom",
+      tag: "Zoom",
+      src: "clips/bg-zoom.mp4",
+      poster: "clips/bg-zoom.jpg",
+      note: "Training Mode: the middle of the scope enlarged in a round lens. Recorded with beta 14's lens; beta 15 and 16 keep it fixed in the middle."
+    },
+    {
+      title: "Recoil control in a spray",
+      tag: "Recoil",
+      src: "clips/bg-recoil.mp4",
+      poster: "clips/bg-recoil.jpg",
+      note: "Training Mode: a full-auto spray through a scope while KJ pulls down; the aim stays on the target."
+    },
     {
       title: "A tour of KJ",
       tag: "App",
