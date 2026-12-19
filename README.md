@@ -88,11 +88,11 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 ## Beta
 
 New things are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub **pre-release**. The newest
-is [KJ 6.2 beta 14](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.14). Since beta 10 it has gained:
+is [KJ 6.2 beta 15](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.15). Since beta 10 it has gained:
 
-- **Scope zoom (off until you switch it on).** Aim down a scope and press the zoom key: a round lens over the inside of the scope
-  shows the middle of it 1.5, 2, 3 or 4 times larger, one step a press, and follows the scope as the gun sways (*Overlay › Scope
-  zoom*). It is Windows' own enlargement of PUBG's picture, so it can't add detail.
+- **Scope zoom (off until you switch it on).** Aim and press the zoom key: a round lens fixed in the middle of the screen shows
+  the middle 1.5, 2, 3 or 4 times larger, one step a press, with a plus sign over the very middle (*Overlay › Scope zoom*). Beta 15
+  stopped it drifting. It is Windows' own enlargement of PUBG's picture, so it can't add detail.
 - **Calibrate a gun: no recoil.** One button (*Guns › Measure a gun*). KJ says each step in the game: hold still, empty 10 magazines
   at a wall in Training Mode, then 3 more while it pulls. It saves the result and uses it by itself.
 - **Rapid fire, an auto clicker (off until you switch it on).** Hold the right mouse button, then the left: KJ clicks at the pace
