@@ -90,7 +90,7 @@ sensitivity it was tuned at, so on your PC it is rescaled to your PUBG sensitivi
 ## Beta
 
 New things are tried out first in **KJ BETA**: a separate `KJ-Beta.exe`, published as a GitHub **pre-release**. The newest
-is [KJ 6.2 beta 19](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.19). Since beta 10 it has gained:
+is [KJ 6.2 beta 20](https://github.com/KushJivani/Pubg-recoil-controller/releases/tag/v6.2-beta.20). Since beta 10 it has gained:
 
 - **Auto recoil control (off until you switch it on).** KJ picks the pull from everything it reads on the screen (gun,
   attachments, sight, stance) and tunes each gun's pull from your sprays in matches, a few percent a spray (*Guns › Auto recoil
